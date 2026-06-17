@@ -1,0 +1,21 @@
+{
+  "name": "hype-launchpad",
+  "version": "1.0.0",
+  "description": "GenLayer Intelligent Contract gating token launch liquidity behind decentralized AI consensus on genuine community engagement.",
+  "keywords": [
+    "genlayer", "launchpad", "memecoin", "blockchain", "ai",
+    "consensus", "web3", "sybil-resistance", "defi"
+  ],
+  "homepage": "https://studio.genlayer.com/?import-contract=0xF4E434a871F02fBA3050821DbD8f9BBa40FC71aF",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JimmyOgb/hype-launchpad"
+  },
+  "license": "MIT",
+  "scripts": {
+    "dev": "npx serve frontend/",
+    "start": "npx serve frontend/",
+    "deploy:netlify": "netlify deploy --prod --dir frontend/",
+    "deploy:vercel": "vercel --prod"
+  }
+}
